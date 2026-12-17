@@ -18,4 +18,11 @@ public class practice{
     }
 }
 
+
+
+// Check whether a number is even or odd
+// Logic:
+// - If a number is divisible by 2 (remainder = 0), it is Even.
+// - Otherwise, it is Odd.
+
     
